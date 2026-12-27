@@ -1,0 +1,13 @@
+{
+  "name": "Offset Maker for Cricut",
+  "slug": "offset-maker-for-cricut",
+  "url": "https://rel8ble.github.io/cutpath/offset-maker-for-cricut/",
+  "tagline": "Add an even border around any picture and save a sticker PNG, SVG or DXF, free.",
+  "description": "Drop in a PNG, JPG or SVG, type the picture width and border width in inches, and get an even outline around it for stickers, backing layers and layered vinyl. The page shows how many separate pieces the border makes and the total size before you download. Saves a sticker PNG, a border SVG or DXF, or a two-layer SVG, with borders up to 3 inches. Everything runs on your device, with no account and no export limit. Made by CutPath. Not affiliated with Cricut or Silhouette America.",
+  "category": "Design",
+  "pricing": "Free",
+  "open_source": false,
+  "tags": ["offset", "stickers", "svg", "dxf", "cricut"],
+  "featured": false,
+  "submitted_at": "2026-12-27"
+}
